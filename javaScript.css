@@ -1,0 +1,62 @@
+/* Body and General Styles */
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0;
+}
+
+/* Count Label */
+#countLabel {
+  font-size: 48px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Buttons Container */
+div {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#decreaseCount {
+  background-color: #e74c3c;
+  color: white;
+}
+
+#decreaseCount:hover {
+  background-color: #c0392b;
+}
+
+#resetCount {
+  background-color: #f39c12;
+  color: white;
+}
+
+#resetCount:hover {
+  background-color: #e67e22;
+}
+
+#increaseCount {
+  background-color: #27ae60;
+  color: white;
+}
+
+#increaseCount:hover {
+  background-color: #229954;
+}
